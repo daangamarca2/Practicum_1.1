@@ -1,8 +1,8 @@
 # Prácticum 1.1 · Películas
 Fundamentos de Base de Datos + Programación Funcional y Reactiva
 
-**Grupo:** #8 · **Integrantes:** Juan Diego Guerrero, Ismael Sarango Lojan, Mateo Peralta Alvarado, Arturo Angamarca Alarcon 
-**Dataset:** `pi_movies_complete.csv` (colocarlo en `Datos/`; no se sube al repositorio)
+**Grupo:** 8 · **Integrantes:** Juan Diego Guerrero, Ismael Sarango Lojan, Mateo Peralta Alvarado, Arturo Angamarca Alarcon 
+**Dataset:** `pi_movies_complete.csv`
 
 ## Carpetas
 | Carpeta | Contenido | Herramienta |
