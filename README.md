@@ -14,8 +14,3 @@ Fundamentos de Base de Datos + Programación Funcional y Reactiva
 | `Datos` | Dataset y datos depurados | |
 | `Documentacion` | Análisis de la plantilla y paso a paso | |
 | `Informe` | Informe en Word | |
-
-## Uso de IA generativa
-| Herramienta | Tarea | Qué se revisó o corrigió |
-|---|---|---|
-| Claude (Anthropic) | Análisis de la plantilla, revisión del informe anterior y estructura del repositorio |
