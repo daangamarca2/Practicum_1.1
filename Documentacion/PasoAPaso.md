@@ -22,4 +22,3 @@
 - Verbos de las relaciones del diagrama actualizados.
 - PFR-01: nueve reglas de limpieza en Programacion/Utilidades/Reglas.scala y sus pruebas en Programacion/PruebaReglas.scala.
 - Reglas ejecutadas en el equipo (Scala 3.9.0): las nueve pruebas correctas. Captura agregada como Figura 8.
-- Repositorio subido a GitHub (commit 5d22b6a). Agregados al informe el enlace, el commit, la Figura 9 y los permalinks.
